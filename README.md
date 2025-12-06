@@ -1,1 +1,1 @@
-# quantum_algos
+# quantum_learning
